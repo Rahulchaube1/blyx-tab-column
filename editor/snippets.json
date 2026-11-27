@@ -1,0 +1,12 @@
+{
+  "tab_column": {
+    "prefix": "tab_column",
+    "body": "tab_column(${1:column}, ${2:width})",
+    "description": "Tab Column \u00b7 Advance a zero-based text column to the next tab stop for a positive tab width."
+  },
+  "Import tab_column": {
+    "prefix": "use_tab_column",
+    "body": "use vendor::tab_column::tab_column;",
+    "description": "Import the installed Tab Column module"
+  }
+}
